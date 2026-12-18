@@ -1,8 +1,3 @@
 {
-  "buildCommand": "npm run build",
-  "outputDirectory": "public",
-  "cleanUrls": true,
-  "headers": [
-    { "source": "/admin/(.*)", "headers": [{ "key": "Cache-Control", "value": "no-store" }] }
-  ]
+  "outputDirectory": "public"
 }
