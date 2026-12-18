@@ -1,0 +1,24 @@
+{
+  "hero_title": "TOGETHER WE CAN MAKE A DIFFERENCE",
+  "hero_text": "We are committed to helping those in need. We believe that everyone deserves to smile.",
+  "hero_image": "/images/group-banner.jpg",
+  "hero_slides": [
+    "/images/outreach-crowd.jpg",
+    "/images/school-kids-banner.jpg",
+    "/images/palace.jpg"
+  ],
+  "health_text": "Good health is a basic human right, and we are working to make it a reality for everyone. We believe that everyone should have access to quality healthcare, regardless of their income or background.",
+  "education_text": "We believe that education is the key to a brighter future. We are committed to providing educational opportunities to all regardless of their socio-economic status or background.",
+  "about_text": "To create awareness through information dissemination on relevant health care support and good governance to the neglected rural communities regardless of their background.\n\nTo provide school fees and materials for school drop out. We believe that education is the key to bright future.\n\nTo empower and improve the socio-economic status of vulnerable women and children.",
+  "about_image": "/images/outreach-crowd.jpg",
+  "volunteer_text": "Are you passionate about making a difference in the world?\n\nIf you are interested in volunteering with us, our program is designed to be flexible and accessible, so you can choose the level of commitment that works for you best.",
+  "volunteer_image": "/images/form-filling.jpg",
+  "support_items": [
+    "Money Donation",
+    "Food Donation",
+    "Drugs Donation",
+    "Dress Donation",
+    "Education Donation",
+    "Sponsorship/Partnership"
+  ]
+}

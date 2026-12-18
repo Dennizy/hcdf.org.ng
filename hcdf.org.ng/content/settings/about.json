@@ -1,0 +1,91 @@
+{
+  "quote": "Coming together is a beginning, staying together is progress, and working together is success",
+  "quote_author": "Henry Ford.",
+  "who_we_are": "Helen's Community Development Foundation (HCDF) was started as Helen's Foundation registered with the Kogi State Ministry of Women Affairs and Social Development on the 7th of October, 2022. Upon registration with the Cooperate Affairs Commission (CAC), the foundation was renamed to Helen's Community Development Foundation (HCDF) on the 14th of March, 2023.\nHCDF is an upcoming and not for profile organization established solely humanitarian services to vulnerable people.",
+  "mission": "To create awareness through information on relevant health care support and good governance to the neglected rural communities regardless of their background.\nTo provide school fees and materials for school drop out. We believe that education is the key to bright future.\nTo empower and improve the socio-economic status of vulnerable women and children.",
+  "vision": "To be a change agent in every community we work, to lead and have a voice that advocates for positive change in the society.",
+  "values_intro": "At HCDF, our principles define who we are and how we interact with the world.",
+  "values": [
+    {
+      "name": "Accountability",
+      "text": "Accountability and integrity are the guiding principles that our organization holds paramount when undertaking all projects, whether they are short-term or long-term project."
+    },
+    {
+      "name": "Transparency",
+      "text": "At our organization, we are firmly committed to the belief that trust bestowed upon us by our partners, donors and the communities we serve necessitates a culture of utmost transparency."
+    },
+    {
+      "name": "Commitment",
+      "text": "As responsible stewards of the funds entrusted to us, we are deeply committed to ensuring that resources are utilized with utmost care, integrity and efficiency in alignment mission and vision."
+    },
+    {
+      "name": "Respect",
+      "text": "We believe in the equal value of every human being and the importance of respecting each individual regardless of his background, gender or origin."
+    },
+    {
+      "name": "Equity",
+      "text": "We are deeply committed to the pursuit of equity, recognizing that it is a driving force in creating a fair, inclusive and just society."
+    },
+    {
+      "name": "Service",
+      "text": "At the heart of our organization is a strong commitment to service. We believe that service is a fundamental aspect of our core value and strive to cultivate a culture of service in all we do."
+    }
+  ],
+  "team_intro": "Here, you'll find the incredible individuals who make up our vibrant and talented organization. We're a diverse group of individuals from different backgrounds, experiences, and perspectives, but we share a common vision and a commitment to excellence.",
+  "team": [
+    {
+      "name": "Margaret U. Musa",
+      "role": "Executive Director",
+      "photo": "/images/team-margaret.jpg"
+    },
+    {
+      "name": "Bertila O. Obaje",
+      "role": "Program Manger 1.",
+      "photo": "/images/team-bertila.jpg"
+    },
+    {
+      "name": "Joy O. O.",
+      "role": "Program Manager 2.",
+      "photo": "/images/team-joy.jpg"
+    },
+    {
+      "name": "Dennis O. Musa",
+      "role": "M & E Officer",
+      "photo": "/images/team-dennis.jpg"
+    },
+    {
+      "name": "Patience O. Godspower",
+      "role": "Logistics Officer",
+      "photo": "/images/team-patience.jpg"
+    },
+    {
+      "name": "Lorretta O. Tijani",
+      "role": "Admin Officer",
+      "photo": "/images/team-lorretta.jpg"
+    },
+    {
+      "name": "Faith Iyonor",
+      "role": "Social media Officer",
+      "photo": "/images/team-faith.jpg"
+    },
+    {
+      "name": "Nathan Joseph",
+      "role": "Volunteer",
+      "photo": "/images/team-nathan.jpg"
+    }
+  ],
+  "stats": [
+    {
+      "number": "4.5K+",
+      "label": "Persons helped in the communities"
+    },
+    {
+      "number": "2",
+      "label": "Projects done with our partners"
+    },
+    {
+      "number": "50+",
+      "label": "Volunteers & Community Members"
+    }
+  ]
+}
