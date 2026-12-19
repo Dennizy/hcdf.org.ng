@@ -1,10 +1,19 @@
-// Step 1 of GitHub login for Decap CMS: send the editor to GitHub.
-const crypto = require('crypto');
-module.exports = (req, res) => {
-  const state = crypto.randomBytes(16).toString('hex');
-  res.setHeader('Set-Cookie', `oauth_state=${state}; HttpOnly; Secure; Path=/; SameSite=Lax; Max-Age=600`);
-  const url = 'https://github.com/login/oauth/authorize?' + new URLSearchParams({
-    client_id: process.env.OAUTH_CLIENT_ID || '', scope: 'repo,user', state
+export default async function handler(req, res) {
+  const client_id = process.env.GITHUB_OAUTH_CLIENT_ID;
+  const client_secret = process.env.GITHUB_OAUTH_CLIENT_SECRET;
+  const { code } = req.query;
+  if (!code) {
+    const url = https://github.com/login/oauth/authorize?client_id=${client_id}&scope=repo,user;
+    return res.redirect(url);
+  }
+  const r = await fetch('https://github.com/login/oauth/access_token', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({ client_id, client_secret, code }),
   });
-  res.redirect(302, url);
-};
+  const data = await r.json();
+  const token = data.access_token;
+  const html = <script>window.opener.postMessage('authorization:github:success:{"token":"${token}","provider":"github"}', '*'); window.close();</script>;
+  res.setHeader('Content-Type', 'text/html');
+  return res.send(html);
+}
