@@ -1,11 +1,11 @@
 # CHANGE the two lines marked CHANGE, then commit.
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/hcdf-website   # CHANGE: your GitHub username and repo name
+  repo: Dennizy/hcdf.org.ng   # CHANGE: your GitHub username and repo name
   branch: main
-  base_url: https://YOUR-SITE.vercel.app    # CHANGE: your live Vercel address
+  base_url: https://hcdf.org.ng-hcdf.org.ng.vercel.app    # CHANGE: your live Vercel address
   auth_endpoint: api/auth
-site_url: https://YOUR-SITE.vercel.app
+site_url: https://hcdf.org.ng-hcdf.org.ng.vercel.app
 publish_mode: simple
 media_folder: public/images/uploads
 public_folder: /images/uploads
