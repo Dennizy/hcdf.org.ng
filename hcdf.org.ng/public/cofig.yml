@@ -1,0 +1,180 @@
+# CHANGE the two lines marked CHANGE, then commit.
+backend:
+  name: github
+  repo: Dennizy/hcdf.org.ng   # CHANGE: your GitHub username and repo name
+  branch: main
+  base_url: https://hcdforgng-hcdforgng.vercel.app    # CHANGE: your live Vercel address
+  auth_endpoint: api/auth
+site_url: https://hcdforgng-hcdforgng.vercel.app
+publish_mode: simple
+media_folder: public/images/uploads
+public_folder: /images/uploads
+locale: en
+
+collections:
+  - name: upcoming
+    label: Upcoming Activities
+    folder: content/upcoming
+    extension: json
+    format: json
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    identifier_field: title
+    summary: "{{title}} ({{date}})"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: Time, name: time, widget: string, hint: "Example: 10:00 AM to 6:00 PM" }
+      - { label: Venue, name: venue, widget: string }
+      - { label: Organized By, name: organizer, widget: string, required: false }
+      - { label: Description, name: description, widget: text }
+      - { label: Image, name: image, widget: image, required: false }
+
+  - name: activities
+    label: Activities and Past Projects
+    folder: content/activities
+    extension: json
+    format: json
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    identifier_field: title
+    summary: "{{title}} ({{date}})"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: Venue, name: venue, widget: string, required: false }
+      - { label: Category, name: categories, widget: select, multiple: true, required: false, options: ["Current Projects", "Past Projects", "Health Care", "Humanitarian Emergencies"] }
+      - { label: Image, name: image, widget: image }
+      - { label: Image Caption (optional), name: image_caption, widget: string, required: false }
+      - { label: Story / Write-up, name: story, widget: markdown, hint: "Use ## for sub headings. Leave a blank line between paragraphs." }
+      - { label: Card Title (optional, for the Home page card), name: card_title, widget: string, required: false }
+      - { label: Card Summary (optional, for the Home page card), name: summary, widget: text, required: false }
+      - { label: Show on Home page, name: featured, widget: boolean, default: false }
+      - label: More Photos
+        name: gallery
+        widget: list
+        required: false
+        fields:
+          - { label: Photo, name: image, widget: image }
+          - { label: Caption, name: caption, widget: string, required: false }
+
+  - name: testimonies
+    label: Testimonies
+    folder: content/testimonies
+    extension: json
+    format: json
+    create: true
+    slug: "{{slug}}"
+    identifier_field: name
+    summary: "{{name}} (approved: {{approved}})"
+    fields:
+      - { label: Name, name: name, widget: string }
+      - { label: Testimony, name: testimony, widget: text }
+      - { label: Photo (optional), name: photo, widget: image, required: false }
+      - { label: Approved, name: approved, widget: boolean, default: false, hint: "Only testimonies switched ON appear on the website." }
+      - { label: Submitted (filled automatically), name: submitted, widget: string, required: false }
+
+  - name: settings
+    label: Site Settings
+    files:
+      - name: home
+        label: Home Page
+        file: content/settings/home.json
+        format: json
+        fields:
+          - { label: Hero Title, name: hero_title, widget: string }
+          - { label: Hero Text, name: hero_text, widget: text }
+          - { label: Hero Image, name: hero_image, widget: image }
+          - label: Extra Hero Slides (optional)
+            name: hero_slides
+            widget: list
+            required: false
+            field: { label: Image, name: image, widget: image }
+          - { label: Health Card, name: health_text, widget: text }
+          - { label: Education Card, name: education_text, widget: text }
+          - { label: About Text, name: about_text, widget: text }
+          - { label: About Image, name: about_image, widget: image }
+          - { label: Volunteer Text, name: volunteer_text, widget: text }
+          - { label: Volunteer Image, name: volunteer_image, widget: image }
+          - { label: Support Us Items, name: support_items, widget: list, field: { label: Item, name: item, widget: string } }
+      - name: about
+        label: About Page
+        file: content/settings/about.json
+        format: json
+        fields:
+          - { label: Quote, name: quote, widget: text }
+          - { label: Quote Author, name: quote_author, widget: string }
+          - { label: Who We Are, name: who_we_are, widget: text }
+          - { label: Mission Statement, name: mission, widget: text }
+          - { label: Vision, name: vision, widget: text }
+          - { label: Values Intro, name: values_intro, widget: text }
+          - label: Values
+            name: values
+            widget: list
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Text, name: text, widget: text }
+          - { label: Team Intro, name: team_intro, widget: text }
+          - label: Team
+            name: team
+            widget: list
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Role, name: role, widget: string }
+              - { label: Photo, name: photo, widget: image }
+          - label: Achievements
+            name: stats
+            widget: list
+            fields:
+              - { label: Number, name: number, widget: string, hint: "Example: 4.5K+" }
+              - { label: Label, name: label, widget: string }
+      - name: donate
+        label: Donate and Bank Details
+        file: content/settings/donate.json
+        format: json
+        fields:
+          - { label: Bank Name, name: bank_name, widget: string }
+          - { label: Account Name, name: account_name, widget: string }
+          - { label: Account Number, name: account_number, widget: string }
+          - { label: WhatsApp Number, name: whatsapp_number, widget: string, hint: "Digits only with country code. Example: 2347037929044" }
+          - { label: Receipt Email, name: receipt_email, widget: string, hint: "Uploaded receipts and form messages are sent to this email." }
+          - { label: Donation Note, name: donation_note, widget: text }
+      - name: whatsapp
+        label: WhatsApp Channel
+        file: content/settings/whatsapp.json
+        format: json
+        fields:
+          - { label: WhatsApp Channel Link, name: channel_link, widget: string }
+          - { label: WhatsApp Channel Button Text, name: button_text, widget: string }
+      - name: press
+        label: Press Releases and News
+        file: content/settings/press.json
+        format: json
+        fields:
+          - label: Press Release Titles
+            name: releases
+            widget: list
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Link (optional), name: link, widget: string, required: false }
+          - label: Latest News
+            name: news
+            widget: list
+            fields:
+              - { label: Caption, name: caption, widget: string }
+              - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+              - { label: Image, name: image, widget: image }
+      - name: site
+        label: Contact and Social Links
+        file: content/settings/site.json
+        format: json
+        fields:
+          - { label: Address, name: address, widget: string }
+          - { label: Email, name: email, widget: string }
+          - { label: Phone Numbers, name: phones, widget: string }
+          - label: Social Links
+            name: social
+            widget: list
+            fields:
+              - { label: Network, name: name, widget: select, options: [facebook, linkedin, twitter, youtube, instagram] }
+              - { label: Link, name: url, widget: string }
