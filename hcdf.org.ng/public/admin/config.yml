@@ -3,9 +3,9 @@ backend:
   name: github
   repo: Dennizy/hcdf.org.ng   # CHANGE: your GitHub username and repo name
   branch: main
-  base_url: https://hcdf.org.ng-hcdf.org.ng.vercel.app    # CHANGE: your live Vercel address
+  base_url: https://hcdforgng-hcdforgng.vercel.app    # CHANGE: your live Vercel address
   auth_endpoint: api/auth
-site_url: https://hcdf.org.ng-hcdf.org.ng.vercel.app
+site_url: https://hcdforgng-hcdforgng.vercel.app
 publish_mode: simple
 media_folder: public/images/uploads
 public_folder: /images/uploads
